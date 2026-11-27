@@ -1,0 +1,81 @@
+:root {
+  /* Brand palette (Zeichen gegen Mobbing e. V.) */
+  --brand-dunkelgrau: #3f3f3f;
+  --brand-dunkelblau: #1037a6;
+  --brand-hellblau: #5f85f2;
+  --brand-orange: #fca106;
+  --brand-orange-dark: #8a5400;
+  --brand-tuerkis-dunkel: #317b8f;
+  --brand-tuerkis-hell: #34b2c3;
+  --brand-rot: #fc5752;
+  --brand-rot-dark: #c23b36;
+  --brand-gelb: #ffd101;
+  --brand-grau-hell: #bfbfbf;
+
+  --color-bg: #f5f6f8;
+  --color-surface: #ffffff;
+  --color-border: #e2e5ea;
+  --color-text: #1c222b;
+  --color-text-muted: #636b77;
+  --color-primary: var(--brand-dunkelblau);
+  --color-primary-hover: #0d2f8d;
+  --color-primary-soft-bg: rgba(16, 55, 166, 0.08);
+  --color-primary-contrast: #ffffff;
+  --color-danger: var(--brand-rot-dark);
+  --color-danger-bg: rgba(252, 87, 82, 0.12);
+
+  --status-grey: var(--brand-dunkelgrau);
+  --status-grey-bg: rgba(63, 63, 63, 0.1);
+  --status-blue: var(--brand-dunkelblau);
+  --status-blue-bg: rgba(16, 55, 166, 0.1);
+  --status-amber: var(--brand-orange-dark);
+  --status-amber-bg: rgba(252, 161, 6, 0.15);
+  --status-green: var(--brand-tuerkis-dunkel);
+  --status-green-bg: rgba(49, 123, 143, 0.12);
+  --status-red: var(--brand-rot-dark);
+  --status-red-bg: rgba(252, 87, 82, 0.12);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06);
+  --shadow-md: 0 4px 12px rgba(16, 24, 40, 0.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #15171b;
+    --color-surface: #1e2127;
+    --color-border: #2d313a;
+    --color-text: #eef0f3;
+    --color-text-muted: #9aa2ad;
+    --color-primary: var(--brand-hellblau);
+    --color-primary-hover: #7b9bf5;
+    --color-primary-soft-bg: rgba(95, 133, 242, 0.16);
+    --color-primary-contrast: #0a1b4d;
+    --color-danger: var(--brand-rot);
+    --color-danger-bg: rgba(252, 87, 82, 0.16);
+
+    --status-grey: var(--brand-grau-hell);
+    --status-grey-bg: rgba(191, 191, 191, 0.14);
+    --status-blue: var(--brand-hellblau);
+    --status-blue-bg: rgba(95, 133, 242, 0.16);
+    --status-amber: var(--brand-orange);
+    --status-amber-bg: rgba(252, 161, 6, 0.16);
+    --status-green: var(--brand-tuerkis-hell);
+    --status-green-bg: rgba(52, 178, 195, 0.16);
+    --status-red: var(--brand-rot);
+    --status-red-bg: rgba(252, 87, 82, 0.16);
+  }
+}
